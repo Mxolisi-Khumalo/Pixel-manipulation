@@ -107,7 +107,7 @@ exceed:
     move $s3, $t2               # store the current branch as 255
     add $s7, $s7, $s3           # add the new pixel to the final sum
 
-#convert integer back to string
+# convert integer back to string
 comp_done:
     li  $t2, 1                  # set temporary register to use in sub operation
     li  $t5, 10                 # load the value 10
