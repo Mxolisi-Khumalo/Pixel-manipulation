@@ -39,6 +39,7 @@ main:
     li $t7, 23
     move $s5, $zero             # set the input lines counter
 
+# Store the header
 store_header:
     move $t0, $zero         # set header counter to 0
 
