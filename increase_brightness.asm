@@ -166,11 +166,12 @@ close:
     syscall
 
 exit:
-    
+    # Converting the integer sums into floats
     mtc1 $s6, $f2
     mtc1 $s7, $f3
     mtc1 $s5, $f4
 
+    # getting average RPG value for input and output files
     div.s $f5, $f2, $f4
     div.s $f7, $f3, $f4
 
