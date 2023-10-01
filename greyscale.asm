@@ -64,7 +64,8 @@ start:
 line_manipulator:
     li   $s4, 13                # null terminator identifier
     move $t0, $zero             # set the single line loop counter to zero
-
+    
+# load RPG value to line buffer
 line_loop:
     lb  $t1, 0($a1)             # load byte from input buffer
     sb  $t1, 0($s2)             # store byte in a line buffer
