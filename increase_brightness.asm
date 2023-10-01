@@ -123,7 +123,7 @@ convert_loop:
     bnez $s3, convert_loop      # repeat until quotient is zero
     addi $s2, $s2, 1            # move the index of line buffer to first byte
 
-#write line to out_buffer
+# write line to out_buffer
     move $t0, $zero             # set loop counter to zero
 
 line_write_loop:
