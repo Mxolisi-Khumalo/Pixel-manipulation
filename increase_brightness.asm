@@ -32,12 +32,12 @@ main:
     syscall
 
     la  $a2, out_buffer     # assign output buffer to $a2
-    la  $a1, in_buffer      # assign input buffer
+    la  $a1, in_buffer      # assign input buffer to $a1
     la  $s2, line           # assign the single line buffer to $s2
     move $s6, $zero         # original sum
     move $s7, $zero         # final sum
-    li $t7, 23
-    move $s5, $zero             # set the input lines counter
+    li $t7, 23              # bits count
+    move $s5, $zero         # set the input lines counter
 
 # Store the header
 store_header:
@@ -133,7 +133,7 @@ line_write_loop:
     addi $a2, $a2, 1            # move to the next space in the outputh buffer
     addi $s2, $s2, 1            # move to the next byte in the line buffer
     addi $t0, $t0, 1            # increment the loop counter
-    addi $t7, $t7, 1            # increment the loop counter
+    addi $t7, $t7, 1            # increment the bytes counter
     j line_write_loop
 
 line_write_done:
@@ -156,7 +156,7 @@ write:
     li  $v0,15		        # write_file syscall code = 15
     move $a0,$s1	        # file descriptor
     la  $a1,out_buffer	    # the string that will be written
-    move  $a2,$t7	    # length of the fileWords string
+    move  $a2,$t7	        # length of the fileWords string
     syscall
 
 close:
@@ -166,7 +166,7 @@ close:
     syscall
 
 exit:
-
+    
     mtc1 $s6, $f2
     mtc1 $s7, $f3
     mtc1 $s5, $f4
