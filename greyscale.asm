@@ -1,6 +1,6 @@
 .data
-    inputFile:  .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/mips_1/sample_images/house_64_in_ascii_cr.ppm"
-    outputFile: .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/mips_1/testWriteFile2"
+    inputFile:  .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/ACRH_Assignment/sample_images/house_64_in_ascii_cr.ppm"
+    outputFile: .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/ACRH_Assignment/testWriteFile2"
     in_buffer:  .space 65000
     out_buffer: .space 65000
     line:       .space 3
