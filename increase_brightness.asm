@@ -57,6 +57,7 @@ line_manipulator:
     move $t0, $zero             # set the single line loop counter to zero
     move $t6, $zero         # pixel line counter
 
+# store a line in the line buffer
 line_loop:
     lb  $t1, 0($a1)             # load byte from input buffer
     sb  $t1, 0($s2)             # store byte in a line buffer
