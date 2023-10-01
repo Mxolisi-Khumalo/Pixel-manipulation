@@ -121,7 +121,7 @@ comp_done:
     li  $t2, 1                  # set temporary register to use in sub operation
     li  $t5, 10                 # load the value 10
 
-# Convert int sum to string
+# Convert RPG sum to string
 convert_loop:
     div $s3, $t5                # divide $s3 by 10
     mfhi $t1                    # get the remainder
