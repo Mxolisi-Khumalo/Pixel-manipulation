@@ -103,7 +103,7 @@ end_loop:
     bne $t6, 3, line_manipulator
 
     li  $t1, 300
-    blt $s6, $t1, two_dig_ave
+    blt $s6, $t1, two_dig_ave  # if the average is a 2 digit value
     addi $s2, $s2, 2           # move to the last char of line buffer
 
 # calculating the averages
@@ -113,6 +113,7 @@ calc_ave:
     mflo $s3                    # get the average pixel value
     j comp_done
 
+# for double digit averages
 two_dig_ave:
     addi $s2, $s2, 1
     j calc_ave
