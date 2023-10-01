@@ -95,12 +95,14 @@ end_loop:
     blt $s3 ,$t2, add_ten       # if the current pixel value < 255, branch to add_ten
     j comp_done
 
+# increase each RGB value by 10
 add_ten:
     addi $s3, $s3, 10           # add 10 to the current pixel
     bgt $s3, $t2, exceed        # if current pixel > 255 branch to exceed
     add $s7, $s7, $s3           # add the new pixel to the final sum
     j comp_done
 
+# limit if it exceeds 255
 exceed:
     move $s3, $t2               # store the current branch as 255
     add $s7, $s7, $s3           # add the new pixel to the final sum
