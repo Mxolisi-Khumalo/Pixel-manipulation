@@ -1,6 +1,6 @@
 .data
-    inputFile:  .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/mips_1/sample_images/house_64_in_ascii_cr.ppm"
-    outputFile: .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/mips_1/testWriteFile"
+    inputFile:  .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/ACRH_Assignment/sample_images/house_64_in_ascii_cr.ppm"
+    outputFile: .asciiz "/Users/mxolisikhumalo/Desktop/ARCH/ACRH_Assignment/testWriteFile"
     in_buffer:  .space 65000
     out_buffer: .space 65000
     line:       .space 3
@@ -86,7 +86,7 @@ loop_convert:
     j loop_convert
 
 end_loop:
-    add $s6, $s6, $s3           # add the current pixel to the max 
+    add $s6, $s6, $s3           # add the current pixel to the max
     li  $t2, 1                  # set temp register to 1 to use in sub operation
     sub $s2, $s2, $t2           # move to the last char of line buffer
     li  $t2, 255                # store the max pixel value
