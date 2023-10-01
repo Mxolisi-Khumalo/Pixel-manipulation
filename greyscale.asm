@@ -64,7 +64,7 @@ start:
 line_manipulator:
     li   $s4, 13                # null terminator identifier
     move $t0, $zero             # set the single line loop counter to zero
-    
+
 # load RPG value to line buffer
 line_loop:
     lb  $t1, 0($a1)             # load byte from input buffer
@@ -106,6 +106,7 @@ end_loop:
     blt $s6, $t1, two_dig_ave
     addi $s2, $s2, 2           # move to the last char of line buffer
 
+# calculating the averages
 calc_ave:
     li  $t2, 3
     div $s6, $t2                # divide the sum of the pixel value by 3
