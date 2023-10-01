@@ -55,7 +55,7 @@ store_loop:
 line_manipulator:
     li   $s4, 13                # null terminator identifier
     move $t0, $zero             # set the single line loop counter to zero
-    move $t6, $zero         # pixel line counter
+    move $t6, $zero             # pixel line counter
 
 # store a line in the line buffer
 line_loop:
