@@ -72,7 +72,7 @@ line_done:
     addi $a1, $a1, 2            # move to the starting byte of next line in the input buffer
     sub $s2, $s2, $t0           # return to starting index of the line buffer
 
-#convert the line to a integer
+# convert the line to a integer
     move $s3, $zero             # register to store intiger version of line
     li  $t3, 48                 # load uniq value of zero
     li  $t5, 10                 # load the value of 10
