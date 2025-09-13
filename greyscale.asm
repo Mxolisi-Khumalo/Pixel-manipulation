@@ -18,7 +18,7 @@ main:
     li  $a1,0               # file flag = read (0)
     syscall
     move $s0,$v0        	# save the file descriptor. $s0 = file
-
+    move
     # Read the file contents
     li  $v0, 14		        # read_file syscall code = 14
     move $a0,$s0		    # file descriptor

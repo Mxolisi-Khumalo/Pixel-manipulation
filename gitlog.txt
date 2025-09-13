@@ -1,0 +1,117 @@
+commit 1ab020ad7bd383a3215406585275636662f69df7 (HEAD -> main)
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 21:06:09 2023 +0200
+
+    Programs passed function test
+
+commit bdfa77ea2f6cfa3b48af3a04bb3254a56c79b03b
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 21:05:24 2023 +0200
+
+    Final version of README file
+
+commit ea195ffcc3bc540ead4e774d1a5c456fe0b0fd03
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 21:01:19 2023 +0200
+
+    Final version of the greyscale program
+
+commit 3ed2751603f25876aa773010239e8283cd781849
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:58:40 2023 +0200
+
+    Implemented writing average values to output buffer in the greyscale program
+
+commit b9805a78a86f1f1ba5d3b6ea3c8a46f44b43c691
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:54:51 2023 +0200
+
+    Implemented calculating average RPG value in the greyscale program
+
+commit f3cd0bbe37d84635f6e152a5b4dd692104713771
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:52:19 2023 +0200
+
+    Implemented reading three RPG values of a pixel one at a time in the greysca
+le program
+
+commit 0d3bdb4688f62200afa9678db7696ff3bbdac345
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:48:55 2023 +0200
+
+    First version of greyscale program
+
+commit 47dfcf0ddfa14f5feab3f9db51745e91dc5a58f0
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:43:24 2023 +0200
+
+    First version of README file
+
+commit e9e044d9c7f8b386975d67b2f4a43bf5848aa799
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:41:27 2023 +0200
+
+    final version of increase brightness program
+
+commit d168e3b9eeb8cc8ee4be4c5cfb42624e36bba39d
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:39:41 2023 +0200
+
+    implemented average calculation and printing in the increase brightness prog
+ram
+
+commit f45fed24858d9c40857bec0c151069e3d8eaf97a
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:37:02 2023 +0200
+
+    second version of increase brightness program
+
+commit 177cef8fb05be4d5872675d6f85113b3d5c414d3
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:33:16 2023 +0200
+
+    implemented writing each line buffer to larger output buffer in the increase
+ brightness program
+
+commit 4cd3285c07dea47693a61b2788ac36f0abb2828e
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:30:33 2023 +0200
+
+    implemented integer to string conversion in the increase brightness program
+
+commit 0727648b2a2bf7da68b83b6f89a2fd535d878097
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:29:26 2023 +0200
+
+    implemented increasing RPG value and limiting in the increase brightness pro
+gram
+
+commit ba6a9b99caff8f2ba2693e14d54d792a2aa76051
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:25:44 2023 +0200
+
+    implemented string to integer conversion in the increase brightness program
+
+commit 5341c67a99cc7efb4d2203d936c881d404452dad
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:17:04 2023 +0200
+
+    implemented a line buffer to read in each RGB value in the increase brightness program
+
+commit ff756ad8400905c7d6de5b7b3f7795838a710c47
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 20:05:14 2023 +0200
+
+    implemented storing header in increase brightness program
+
+commit eb32c57395f761e6c699cc68e9700d8f23a37f33
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 19:46:08 2023 +0200
+
+    increase brightness program read and write file contents successfully
+
+commit f26869f68431cbae16b812407f93bd5f7638c28e
+Author: Mxolisi Khumalo <mxolisikhumalo@Mxolisis-MacBook-Pro.local>
+Date:   Sun Oct 1 19:34:26 2023 +0200
+
+    first version of increase brightness program

@@ -1,4 +1,4 @@
--Concurrency Assignment 2023
+-Architecture Assignment 2023
 -Program: increase_brightness.asm
 
 Description:
